@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#8C2F1E">
+<title>Panruti Academy | Tuition and entrance coaching in Panruti</title>
+<meta name="description" content="Small-batch tuition for Class 6 to 12, NEET, JEE and TNPSC coaching in Panruti, Cuddalore district. Book a free demo class.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Noto+Sans+Tamil:wght@600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238C2F1E'/%3E%3Cpath d='M18 20h12a6 6 0 0 1 6 6v20a5 5 0 0 0-5-5H18z' fill='%23FBF6EE'/%3E%3Cpath d='M46 20H34a6 6 0 0 0-6 6v20a5 5 0 0 1 5-5h13z' fill='%23D99A2B'/%3E%3C/svg%3E">
+
+<!-- ==========================================================================
+     PANRUTI ACADEMY  |  DEMO SITE FOR A COACHING CENTRE
+     --------------------------------------------------------------------------
+     REBRANDING: everything you need to change is in the CONFIG block below.
+     Change the values, save, upload again. No other part of the file needs
+     editing. The page builds every section from this config.
+     ========================================================================== -->
+<script>
+window.SITE = {
+  /* 1. NAME AND TAGLINE */
+  name: "Panruti Academy",
+  initials: "PA",
+  headline: "Better marks start with",
+  headlineAccent: "one good teacher",
+  tagline: "Tuition and entrance coaching for Class 6 to 12, in the heart of Panruti.",
+  taglineTamil: "பண்ருட்டியில் தரமான கல்வி, சிறந்த முடிவுகள்.",
+  heroNote: "New batches start 5 January. Free demo class this week.",
+
+  /* 2. CONTACT (change these three lines first) */
+  phoneDisplay: "+91 90000 00000",
+  phoneRaw: "+919000000000",
+  whatsapp: "919000000000",
+  whatsappMessage: "Hi Panruti Academy, I would like to book a free demo class.",
+  address: ["2nd Floor, 14 Cuddalore Main Road", "Panruti, Cuddalore district", "Tamil Nadu 607106"],
+  mapQuery: "Panruti, Cuddalore, Tamil Nadu",
+  hours: [
+    { days: "Monday to Saturday", time: "4:00 PM to 8:30 PM" },
+    { days: "Sunday", time: "9:00 AM to 1:00 PM (tests only)" }
+  ],
+
+  /* 3. COURSES (add or remove entries freely) */
+  courses: [
+    { icon: "book", name: "Class 6 to 10", detail: "Maths, Science, Social Science, English. State board and CBSE syllabus, with weekly tests.", fee: "₹900 / month", timing: "Mon to Sat, 4:30 to 6:00 PM" },
+    { icon: "atom", name: "Class 11 and 12", detail: "Physics, Chemistry, Maths and Biology. Board exam focus with previous year papers.", fee: "₹1,500 / month", timing: "Mon to Sat, 6:00 to 8:00 PM" },
+    { icon: "target", name: "NEET and JEE foundation", detail: "Concept building from Class 11, mock tests every fortnight, and one-to-one doubt clearing.", fee: "₹2,000 / month", timing: "Sunday 9:00 AM to 1:00 PM, Wednesday 6:00 to 8:00 PM" },
+    { icon: "chat", name: "Spoken English", detail: "Speaking practice, interviews and group discussion for school and college students.", fee: "₹700 / month", timing: "Tuesday and Thursday, 5:00 to 6:00 PM" }
+  ],
+
+  /* 4. WHY STUDENTS JOIN */
+  whyUs: [
+    { icon: "users", title: "Small batches", text: "Twenty students per batch, so every doubt gets answered in class." },
+    { icon: "chart", title: "Weekly test reports", text: "Marks and attendance sent to parents on WhatsApp every Saturday." },
+    { icon: "clock", title: "Doubt hour", text: "One free hour after every class for doubts, no extra fee." },
+    { icon: "check", title: "Free demo class", text: "Sit in a full class first. Pay only if you decide to continue." }
+  ],
+
+  /* 5. RESULTS STRIP AND TOPPERS (replace with real numbers) */
+  stats: [
+    { value: "94%", label: "of Class 10 students scored above 90% in 2026" },
+    { value: "11", label: "NEET selections in the last three years" },
+    { value: "20", label: "students per batch, never more" },
+    { value: "9", label: "years of teaching in Panruti" }
+  ],
+  toppers: [
+    { name: "S. Divya", score: "494 / 500", note: "Class 10, 2026" },
+    { name: "K. Aravind", score: "578 / 600", note: "Class 12, 2026" },
+    { name: "M. Nithya", score: "612 / 720", note: "NEET, 2026" }
+  ],
+
+  /* 6. FACULTY */
+  faculty: [
+    { name: "R. Karthikeyan", subject: "Maths and Physics", exp: "14 years of teaching, Anna University alumnus" },
+    { name: "S. Priya", subject: "Chemistry and Biology", exp: "9 years of teaching, NEET answer key reviewer" },
+    { name: "M. Anand", subject: "English and Social Science", exp: "11 years of teaching, spoken English trainer" }
+  ],
+
+  /* 7. TESTIMONIALS */
+  testimonials: [
+    { quote: "My daughter went from 62 to 91 in Maths in one year. The weekly test reports told us exactly where she stood.", name: "Lakshmi R.", role: "Parent, Class 10" },
+    { quote: "I joined the NEET batch in Class 11. The doubt hour after every class is what made the difference for me.", name: "Aravind K.", role: "NEET 2026" },
+    { quote: "They call us if a student misses two classes. That is why we send both our children here.", name: "Suresh M.", role: "Parent, Class 8 and 12" }
+  ],
+
+  /* 8. FOOTER CREDIT (set to "" to hide) */
+  credit: "Site by SpiderWeb Verse",
+  demoNote: "Fees, timings and results on this page are examples for the demo. Edit them in the config at the top of index.html."
+};
+</script>
+
+<style>
+:root{
+  --ink:#241C18; --ink-soft:#5F5149; --cream:#FBF6EE; --paper:#fff;
+  --brand:#8C2F1E; --brand-dark:#6E2416; --clay:#B8481F; --gold:#D99A2B;
+  --line:#EADFCF; --tint:#F6EDE0;
+  --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --tamil:"Noto Sans Tamil","Latha","Nirmala UI",var(--sans);
+  --radius:18px; --shadow:0 1px 2px rgba(36,28,24,.05),0 12px 32px rgba(36,28,24,.07);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0;font-weight:800}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:100}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(251,246,238,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:800;letter-spacing:-.02em}
+.brand:hover{text-decoration:none}
+.brand-mark{width:38px;height:38px;border-radius:11px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:800;letter-spacing:.02em}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text small{font-size:11px;font-weight:600;color:var(--ink-soft);letter-spacing:.12em;text-transform:uppercase}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a{color:var(--ink-soft);font-size:15px;font-weight:600}
+.nav a:hover{color:var(--brand);text-decoration:none}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;font-weight:700}
+.header-cta:hover{background:var(--brand-dark);text-decoration:none}
+.header-cta svg{width:17px;height:17px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:16px;border:1px solid transparent;transition:transform .15s ease,background .15s ease,box-shadow .15s ease}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(140,47,30,.22)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--clay);color:var(--brand)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 420px at 85% -10%,rgba(217,154,43,.20),transparent 70%),
+  radial-gradient(700px 380px at 0% 10%,rgba(184,72,31,.10),transparent 65%),
+  var(--cream)}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:72px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:7px 13px;border-radius:999px}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.hero h1{font-size:clamp(2.1rem,4.4vw,3.5rem);margin:18px 0 0}
+.hero h1 .accent{color:var(--brand)}
+.tamil{font-family:var(--tamil);font-size:17px;color:var(--clay);font-weight:600;margin-top:12px;line-height:1.5}
+.hero p.lead{font-size:18px;color:var(--ink-soft);margin-top:14px;max-width:33em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-note{display:flex;align-items:center;gap:9px;margin-top:18px;font-size:14.5px;color:var(--ink-soft)}
+.hero-note svg{width:17px;height:17px;color:var(--clay);flex:none}
+.hero-card{background:var(--paper);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:26px;position:relative}
+.hero-card .badge{position:absolute;top:-13px;right:22px;background:var(--gold);color:#3A2708;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.hero-card h2{font-size:19px;letter-spacing:-.01em}
+.hero-card .big{font-family:var(--sans);font-size:52px;font-weight:800;color:var(--brand);letter-spacing:-.03em;line-height:1;margin:14px 0 6px}
+.hero-card .cap{font-size:14.5px;color:var(--ink-soft)}
+.hero-card hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.hero-rows{display:grid;gap:12px}
+.hero-row{display:flex;align-items:center;gap:11px;font-size:14.5px;color:var(--ink)}
+.hero-row svg{width:19px;height:19px;color:var(--clay);flex:none}
+.hero-row b{font-weight:700}
+
+/* sections */
+section{padding:76px 0}
+.section-head{max-width:44rem;margin-bottom:38px}
+.section-head h2{font-size:clamp(1.65rem,3.4vw,2.35rem);margin-top:12px}
+.section-head p{color:var(--ink-soft);margin-top:12px;font-size:17px}
+.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.note{font-size:13.5px;color:var(--ink-soft);background:var(--tint);border:1px dashed #DCC7A8;border-radius:12px;padding:10px 14px;margin-top:22px}
+
+/* course cards */
+.grid-courses{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.course{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s ease,transform .2s ease,border-color .2s ease}
+.course:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#DCC7A8}
+.course-icon{width:44px;height:44px;border-radius:12px;background:var(--tint);color:var(--brand);display:grid;place-items:center}
+.course-icon svg{width:23px;height:23px}
+.course h3{font-size:19px}
+.course p{font-size:15px;color:var(--ink-soft)}
+.course-meta{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:grid;gap:7px;font-size:14.5px}
+.course-meta span{display:flex;align-items:center;gap:9px;color:var(--ink)}
+.course-meta svg{width:17px;height:17px;color:var(--clay);flex:none}
+.course-meta b{font-weight:700;color:var(--brand)}
+
+/* why us */
+.grid-why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.why .ico{width:40px;height:40px;border-radius:11px;background:#fff;border:1px solid var(--line);color:var(--brand);display:grid;place-items:center;margin-bottom:14px}
+.why .ico svg{width:21px;height:21px}
+.why h3{font-size:16.5px}
+.why p{font-size:14.5px;color:var(--ink-soft);margin-top:7px}
+
+/* results */
+.strip{background:var(--brand);color:#fff;border-radius:26px;padding:34px 30px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.strip .stat .v{font-size:34px;font-weight:800;letter-spacing:-.03em;color:#FBE3BE;line-height:1}
+.strip .stat .l{font-size:13.5px;color:rgba(255,255,255,.86);margin-top:9px;line-height:1.45}
+.toppers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.topper{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;align-items:center;gap:14px}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--tint);color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:15px;flex:none}
+.topper .n{font-weight:700;font-size:15.5px}
+.topper .s{font-size:14px;color:var(--brand);font-weight:700}
+.topper .c{font-size:13px;color:var(--ink-soft)}
+
+/* faculty */
+.grid-fac{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fac{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:center}
+.fac .avatar{width:64px;height:64px;font-size:19px;margin:0 auto 14px;background:linear-gradient(160deg,#F3DFC4,#EBD3B4);color:var(--brand-dark)}
+.fac h3{font-size:17px}
+.fac .sub{color:var(--brand);font-weight:700;font-size:14px;margin-top:5px}
+.fac .exp{color:var(--ink-soft);font-size:14px;margin-top:9px}
+
+/* testimonials */
+.grid-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.quote{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:16px}
+.quote .mark{color:var(--gold)}
+.quote .mark svg{width:26px;height:26px}
+.quote p{font-size:15.5px;color:var(--ink)}
+.quote .who{margin-top:auto;font-size:14px;color:var(--ink-soft)}
+.quote .who b{display:block;color:var(--ink);font-size:15px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.contact-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.contact-list{display:grid;gap:18px;margin-top:6px}
+.c-item{display:flex;gap:13px}
+.c-item .ico{width:38px;height:38px;border-radius:10px;background:var(--tint);color:var(--brand);display:grid;place-items:center;flex:none}
+.c-item .ico svg{width:19px;height:19px}
+.c-item h3{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);font-weight:700}
+.c-item p,.c-item a{font-size:15.5px;color:var(--ink);margin-top:4px}
+.c-item a{font-weight:700;color:var(--brand)}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hours{margin-top:20px;border-top:1px solid var(--line);padding-top:18px;display:grid;gap:9px}
+.hours div{display:flex;justify-content:space-between;gap:14px;font-size:14.5px}
+.hours span:first-child{color:var(--ink-soft)}
+.hours span:last-child{font-weight:700}
+.map{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--paper);display:flex;flex-direction:column;min-height:100%}
+.map-canvas{position:relative;flex:1;min-height:300px;background:
+  linear-gradient(#F1E7D8,#F1E7D8),
+  repeating-linear-gradient(0deg,transparent 0 39px,rgba(140,47,30,.10) 39px 40px),
+  repeating-linear-gradient(90deg,transparent 0 39px,rgba(140,47,30,.10) 39px 40px);
+  background-blend-mode:multiply}
+.map-canvas::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 47%,rgba(217,154,43,.35) 47%,rgba(217,154,43,.35) 51%,transparent 51%)}
+.map-pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px}
+.map-pin svg{width:34px;height:34px;color:var(--brand);filter:drop-shadow(0 4px 8px rgba(36,28,24,.25))}
+.map-pin span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap;box-shadow:var(--shadow)}
+.map-foot{padding:16px 20px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.map-foot p{font-size:14px;color:var(--ink-soft)}
+.map-foot a{font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.map-foot svg{width:16px;height:16px}
+
+/* footer */
+.site-footer{background:var(--ink);color:#E8DED2;padding:52px 0 34px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.site-footer h3{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#FBE3BE;margin-bottom:12px}
+.site-footer p,.site-footer a{font-size:14.5px;color:#D9CCBE;line-height:1.7}
+.site-footer a:hover{color:#fff}
+.site-footer .brand-mark{background:#3A2A22;color:#FBE3BE}
+.foot-bottom{margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13.5px;color:#B8A796}
+
+/* mobile action bar */
+.mobile-bar{display:none}
+@media (max-width:960px){
+  .hero-inner{grid-template-columns:1fr;gap:36px;padding-top:44px;padding-bottom:56px}
+  .grid-why{grid-template-columns:repeat(2,1fr)}
+  .grid-courses{grid-template-columns:1fr}
+  .grid-fac,.grid-quotes,.toppers{grid-template-columns:1fr}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav{display:none}
+}
+@media (max-width:720px){
+  body{font-size:16px;padding-bottom:76px}
+  section{padding:56px 0}
+  .header-inner{height:62px}
+  .hero h1{font-size:clamp(1.9rem,8vw,2.5rem)}
+  .hero-card{padding:22px}
+  .hero-card .big{font-size:44px}
+  .strip{padding:26px 22px;gap:18px}
+  .strip .stat .v{font-size:28px}
+  .foot-grid{grid-template-columns:1fr;gap:26px}
+  .site-footer{padding:40px 0 28px}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,238,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px)}
+  .mobile-bar .btn{padding:12px 14px;font-size:15px}
+}
+@media (max-width:420px){.brand-text small{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Panruti Academy home">
+      <span class="brand-mark" data-bind="initials">PA</span>
+      <span class="brand-text">
+        <strong data-bind="name">Panruti Academy</strong>
+        <small>Tuition and entrance coaching</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#courses">Courses</a>
+      <a href="#why">Why us</a>
+      <a href="#results">Results</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" data-href="whatsapp" href="#contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.9L3 21l1.9-4.9A8.4 8.4 0 0 1 12.5 3a8.4 8.4 0 0 1 8.5 8.5Z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Panruti, Cuddalore district</span>
+        <h1>Better marks start with <span class="accent">one good teacher</span>.</h1>
+        <p class="tamil" data-bind="taglineTamil">பண்ருட்டியில் தரமான கல்வி, சிறந்த முடிவுகள்.</p>
+        <p class="lead" data-bind="tagline">Tuition and entrance coaching for Class 6 to 12, in the heart of Panruti.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" data-href="whatsapp" href="#contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.9L3 21l1.9-4.9A8.4 8.4 0 0 1 12.5 3a8.4 8.4 0 0 1 8.5 8.5Z"/></svg>
+            Book a free demo class
+          </a>
+          <a class="btn btn-ghost" data-href="tel" href="#contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2.1Z"/></svg>
+            <span data-bind="phoneDisplay">+91 90000 00000</span>
+          </a>
+        </div>
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span data-bind="heroNote">New batches start 5 January. Free demo class this week.</span>
+        </p>
+      </div>
+      <aside class="hero-card" aria-label="Results summary">
+        <span class="badge">2026 results</span>
+        <h2>Class 10 board results</h2>
+        <p class="big">94%</p>
+        <p class="cap">of our students scored above 90% in the 2026 board exam.</p>
+        <hr>
+        <div class="hero-rows">
+          <div class="hero-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+            <span><b>Next batch</b> starts 5 January</span>
+          </div>
+          <div class="hero-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
+            <span><b>Free demo class</b> before you pay</span>
+          </div>
+          <div class="hero-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.6"/><path d="M15 20a5 5 0 0 1 6.5-4.8"/></svg>
+            <span><b>20 seats</b> per batch only</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="courses" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> Courses</span>
+        <h2>Classes we run, and what they cost</h2>
+        <p>Every batch runs after school hours so students can attend without missing school. Fees are monthly and include printed test papers.</p>
+      </div>
+      <div class="grid-courses" id="courseGrid"></div>
+      <p class="note" data-bind="demoNote"></p>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> Why us</span>
+        <h2>Small batches, honest feedback, no surprises</h2>
+        <p>Parents in Panruti send us their children because they hear back from us every week, not only at exam time.</p>
+      </div>
+      <div class="grid-why" id="whyGrid"></div>
+    </div>
+  </section>
+
+  <section id="results" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> Results</span>
+        <h2>Numbers from the last three years</h2>
+        <p>We publish the full class result list on the notice board after every board exam, including the marks of students who did not do well.</p>
+      </div>
+      <div class="strip" id="statStrip"></div>
+      <div class="toppers" id="topperRow"></div>
+    </div>
+  </section>
+
+  <section id="faculty">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> Faculty</span>
+        <h2>The teachers your child will actually sit with</h2>
+        <p>Three full-time teachers, all from this district, so students get the same person every week.</p>
+      </div>
+      <div class="grid-fac" id="facultyGrid"></div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> Parents and students</span>
+        <h2>What families in Panruti say</h2>
+      </div>
+      <div class="grid-quotes" id="quoteGrid"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> Contact</span>
+        <h2>Come and see a class before you decide</h2>
+        <p>Walk in during class hours, or send a WhatsApp message and we will keep a seat for the demo class.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-list">
+            <div class="c-item">
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+              <div>
+                <h3>Address</h3>
+                <p id="addressText"></p>
+              </div>
+            </div>
+            <div class="c-item">
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2.1Z"/></svg></span>
+              <div>
+                <h3>Phone and WhatsApp</h3>
+                <p><a data-href="tel" href="#" data-bind="phoneDisplay">+91 90000 00000</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" data-href="whatsapp" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.9L3 21l1.9-4.9A8.4 8.4 0 0 1 12.5 3a8.4 8.4 0 0 1 8.5 8.5Z"/></svg>
+              Book a free demo class
+            </a>
+            <a class="btn btn-ghost" data-href="tel" href="#">Call now</a>
+          </div>
+          <div class="hours" id="hoursList"></div>
+        </div>
+        <div class="map">
+          <div class="map-canvas">
+            <div class="map-pin">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5Z"/></svg>
+              <span data-bind="name">Panruti Academy</span>
+            </div>
+          </div>
+          <div class="map-foot">
+            <p>Panruti, Cuddalore district.</p>
+            <a id="mapLink" href="#" target="_blank" rel="noopener">
+              Open in Maps
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="color:#fff">
+          <span class="brand-mark" data-bind="initials">PA</span>
+          <span class="brand-text"><strong data-bind="name">Panruti Academy</strong><small style="color:#B8A796">Tuition and entrance coaching</small></span>
+        </div>
+        <p id="footerAddress" style="margin-top:14px"></p>
+      </div>
+      <div>
+        <h3>Courses</h3>
+        <ul id="footerCourses"></ul>
+      </div>
+      <div>
+        <h3>Reach us</h3>
+        <ul>
+          <li><a data-href="tel" href="#" data-bind="phoneDisplay">+91 90000 00000</a></li>
+          <li><a data-href="whatsapp" href="#">WhatsApp</a></li>
+          <li><a id="footerMap" href="#" target="_blank" rel="noopener">Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span id="copyright"></span>
+      <span data-bind="credit"></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-ghost" data-href="tel" href="#">Call</a>
+  <a class="btn btn-primary" data-href="whatsapp" href="#">WhatsApp</a>
+</div>
+
+<script>
+(function () {
+  var S = window.SITE || {};
+  var ICONS = {
+    book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/>',
+    atom: '<circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="9" ry="3.8"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)"/>',
+    target: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/>',
+    chat: '<path d="M21 12a8 8 0 0 1-8 8H8l-4 2.5V12a8 8 0 0 1 8-8h1a8 8 0 0 1 8 8Z"/>',
+    users: '<circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.6"/><path d="M15 20a5 5 0 0 1 6.5-4.8"/>',
+    chart: '<path d="M3 20h18"/><path d="M6 20v-6M11 20V8M16 20v-9"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    check: '<path d="m4 12 5 5L20 6"/>',
+    quote: '<path d="M8 7H6a3 3 0 0 0-3 3v7h6v-7"/><path d="M19 7h-2a3 3 0 0 0-3 3v7h6v-7"/>',
+    pin: '<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/>',
+    wallet: '<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/><path d="M16 15h2"/>'
+  };
+  function icon(name) {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[name] || ICONS.book) + '</svg>';
+  }
+  function initials(name) {
+    return String(name || '').replace(/[^A-Za-z .]/g, '').split(/[ .]+/).filter(Boolean).slice(0, 2)
+      .map(function (w) { return w[0].toUpperCase(); }).join('');
+  }
+  function byId(id) { return document.getElementById(id); }
+  function waLink() {
+    var digits = String(S.whatsapp || '').replace(/[^0-9]/g, '');
+    return 'https://wa.me/' + digits + '?text=' + encodeURIComponent(S.whatsappMessage || '');
+  }
+  var mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(S.mapQuery || '');
+
+  /* text bindings */
+  var binds = { initials: S.initials, name: S.name, tagline: S.tagline, taglineTamil: S.taglineTamil,
+    heroNote: S.heroNote, phoneDisplay: S.phoneDisplay, demoNote: S.demoNote, credit: S.credit };
+  document.querySelectorAll('[data-bind]').forEach(function (el) {
+    var v = binds[el.getAttribute('data-bind')];
+    if (v !== undefined) el.textContent = v;
+  });
+  /* link bindings */
+  document.querySelectorAll('[data-href="whatsapp"]').forEach(function (a) { a.href = waLink(); });
+  document.querySelectorAll('[data-href="tel"]').forEach(function (a) { a.href = 'tel:' + (S.phoneRaw || '').replace(/\s/g, ''); });
+
+  var h1 = document.querySelector('.hero h1');
+  if (h1 && S.headline) h1.innerHTML = S.headline + ' <span class="accent">' + S.headlineAccent + '</span>.';
+  document.title = S.name + ' | Tuition and entrance coaching in Panruti';
+
+  /* courses */
+  byId('courseGrid').innerHTML = (S.courses || []).map(function (c) {
+    return '<article class="course"><span class="course-icon">' + icon(c.icon) + '</span>' +
+      '<h3>' + c.name + '</h3><p>' + c.detail + '</p>' +
+      '<div class="course-meta">' +
+        '<span>' + icon('wallet') + '<b>' + c.fee + '</b></span>' +
+        '<span>' + icon('clock') + c.timing + '</span>' +
+      '</div></article>';
+  }).join('');
+
+  /* why us */
+  byId('whyGrid').innerHTML = (S.whyUs || []).map(function (w) {
+    return '<article class="why"><span class="ico">' + icon(w.icon) + '</span><h3>' + w.title + '</h3><p>' + w.text + '</p></article>';
+  }).join('');
+
+  /* stats */
+  byId('statStrip').innerHTML = (S.stats || []).map(function (s) {
+    return '<div class="stat"><div class="v">' + s.value + '</div><div class="l">' + s.label + '</div></div>';
+  }).join('');
+
+  /* toppers */
+  byId('topperRow').innerHTML = (S.toppers || []).map(function (t) {
+    return '<div class="topper"><span class="avatar">' + initials(t.name) + '</span><div>' +
+      '<div class="n">' + t.name + '</div><div class="s">' + t.score + '</div><div class="c">' + t.note + '</div></div></div>';
+  }).join('');
+
+  /* faculty */
+  byId('facultyGrid').innerHTML = (S.faculty || []).map(function (f) {
+    return '<article class="fac"><span class="avatar">' + initials(f.name) + '</span><h3>' + f.name + '</h3>' +
+      '<div class="sub">' + f.subject + '</div><div class="exp">' + f.exp + '</div></article>';
+  }).join('');
+
+  /* testimonials */
+  byId('quoteGrid').innerHTML = (S.testimonials || []).map(function (q) {
+    return '<figure class="quote"><span class="mark">' + icon('quote') + '</span><p>' + q.quote + '</p>' +
+      '<figcaption class="who"><b>' + q.name + '</b>' + q.role + '</figcaption></figure>';
+  }).join('');
+
+  /* contact */
+  byId('addressText').innerHTML = (S.address || []).join('<br>');
+  byId('footerAddress').innerHTML = (S.address || []).join('<br>');
+  byId('hoursList').innerHTML = (S.hours || []).map(function (h) {
+    return '<div><span>' + h.days + '</span><span>' + h.time + '</span></div>';
+  }).join('');
+  byId('mapLink').href = mapUrl;
+  byId('footerMap').href = mapUrl;
+  byId('footerCourses').innerHTML = (S.courses || []).map(function (c) {
+    return '<li><a href="#courses">' + c.name + '</a></li>';
+  }).join('');
+  byId('copyright').textContent = '© ' + new Date().getFullYear() + ' ' + S.name + '. All rights reserved.';
+})();
+</script>
+</body>
+</html>
